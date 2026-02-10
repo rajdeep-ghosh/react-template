@@ -1,0 +1,8 @@
+{
+  "target": "react",
+  "indexToken": "page",
+  "routeToken": "layout",
+  "generatedRouteTree": "./src/route-tree.gen.ts",
+  "quoteStyle": "double",
+  "semicolons": true
+}

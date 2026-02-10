@@ -5,5 +5,5 @@ export const Route = createFileRoute("/")({
 });
 
 function RootPage() {
-  return <div>Hello "index"!</div>;
+  return <div>Hello, World!</div>;
 }

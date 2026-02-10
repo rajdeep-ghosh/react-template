@@ -5,10 +5,5 @@ export const Route = createRootRoute({
 });
 
 function RootLayout() {
-  return (
-    <>
-      <div>Hello "__root"!</div>
-      <Outlet />
-    </>
-  );
+  return <Outlet />;
 }
