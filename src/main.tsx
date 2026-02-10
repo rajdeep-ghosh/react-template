@@ -7,7 +7,11 @@ import { routeTree } from "@/route-tree.gen";
 
 import "@/styles/global.css";
 
-const router = createRouter({ routeTree });
+const router = createRouter({
+  routeTree,
+  scrollRestoration: true,
+  defaultPreload: "intent"
+});
 
 declare module "@tanstack/react-router" {
   interface Register {
